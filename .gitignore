@@ -15,4 +15,8 @@ Saved/
 
 # Specific to your token concern
 Saved/Logs/
-Saved/Config/WindowsEditor/GameUserSettings.ini
+Saved/Config/WindowsEditor/GameUserSettings.ini 
+
+# Docs
+
+*.pdf
