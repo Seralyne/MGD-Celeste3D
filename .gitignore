@@ -1,0 +1,18 @@
+# Unreal Engine Folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Lock files and local settings
+*.sln
+*.suo
+*.user
+*.filters
+*.opendb
+*.db
+
+# Specific to your token concern
+Saved/Logs/
+Saved/Config/WindowsEditor/GameUserSettings.ini
